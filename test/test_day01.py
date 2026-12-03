@@ -1,7 +1,7 @@
 import pytest
 from aocd import get_data
 
-from src.day1 import parse_data, part1, part2
+from src.day01 import parse_data, part1, part2
 
 
 @pytest.fixture()
