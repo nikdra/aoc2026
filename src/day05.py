@@ -96,7 +96,7 @@ def parse_data(data:str) -> list[Instruction]:
 # a standard exhaustive bfs with cycles
 # numbers are nodes, instructions are edges
 # we start with zero presses
-def bfs(data: list[Instruction], rounds: int | None = None):
+def bfs(data: list[Instruction], rounds: int | None = None) -> int:
     total: set[int] = {0}
     curr: set[int] = {0}
     round = 0
