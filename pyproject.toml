@@ -7,4 +7,5 @@ requires-python = ">=3.13"
 dependencies = [
     "advent-of-code-data>=2.2.1",
     "pytest>=9.2.0",
+    "z3-solver>=5.5.0.0",
 ]
